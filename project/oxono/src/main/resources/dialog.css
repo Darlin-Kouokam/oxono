@@ -1,0 +1,83 @@
+
+.start-dialog {
+    -fx-background-color: #b024aa;
+    -fx-border-color: #8b0094;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-padding: 20;
+}
+
+.dialog-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-fill: white;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-padding: 10px;
+}
+
+.dialog-grid {
+    -fx-background-color: #641262;
+    -fx-border-color: #8b0094;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-padding: 15;
+    -fx-hgap: 15;
+    -fx-vgap: 15;
+}
+
+.dialog-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 5px;
+}
+
+.dialog-combobox, .dialog-choicebox {
+    -fx-pref-width: 200px;
+    -fx-background-color: #8b0094;
+    -fx-text-fill: white;
+    -fx-border-color: #a301b4;
+    -fx-border-radius: 5;
+    -fx-font-size: 14px;
+}
+
+.dialog-combobox .arrow, .dialog-choicebox .arrow {
+    -fx-background-color: white;
+}
+
+.dialog-button .button {
+    -fx-background-color: #8b0094;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 2);
+}
+
+.dialog-button .button:hover {
+    -fx-background-color: #a301b4;
+}
+.dialog-pane {
+    -fx-background-color: #930093; /* Fond principal */
+    -fx-border-color: #8b0094;
+    -fx-border-radius: 10;
+    -fx-padding: 20;
+}
+
+.dialog-pane .button-bar {
+    -fx-background-color: #930093; /* Fond du footer */
+    -fx-padding: 10;
+    -fx-alignment: center;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #8b0094;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #a301b4;
+}
